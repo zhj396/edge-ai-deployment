@@ -1,0 +1,18 @@
+# Dependencies for subset construction, analysis, training, and test tooling.
+# Install locally or in Kaggle with `pip install -r train/requirements.txt`.
+# The staged trainer uses the `class_weights` hook in `v8DetectionLoss` and
+# the fractional `multi_scale` setting in Ultralytics 8.4.114.
+ultralytics==8.4.114
+filelock>=3.16.1
+PyYAML>=6.0
+numpy>=1.21
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0
+Pillow
+ImageHash
+tqdm
+matplotlib
+# Test tooling: pytest reads the config in pyproject.toml, flake8 reads .flake8.
+pytest
+flake8
