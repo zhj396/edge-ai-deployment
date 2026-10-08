@@ -1,0 +1,15 @@
+# Dependencies for train_baseline.py and train_staged/. Provision Kaggle with:
+#   pip install -r train/requirements.txt
+# Do NOT `pip install -U ultralytics`: the exact pin below is the release the
+# training pipeline is validated against (docs/TRAINING.md §5);
+# train_staged/utils.py::log_environment warns on drift at startup.
+#
+# The staged trainer uses the per-rank class-weight hook and fractional
+# `multi_scale` configuration in this release.
+ultralytics==8.4.114
+filelock
+PyYAML>=6.0
+numpy>=1.21
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0
